@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bhumitra Jalalpur FPO | Pious Land Millet Snacks</title>
+  <style>
+    :root { --primary: #3f6212; --dark: #274009; --accent: #ca8a04; --bg: #f8faf3; --card: #ffffff; --text: #1f2933; --muted: #52606d; --border: #e1e8cf; }
+    * { box-sizing: border-box; margin: 0; padding: 0; font-family: system-ui, -apple-system, sans-serif; }
+    body { background: var(--bg); color: var(--text); line-height: 1.5; }
+    .demo-bar { background: #fef9c3; color: #713f12; text-align: center; padding: 6px 12px; font-size: 0.78rem; font-weight: 600; }
+    header { background: var(--primary); color: #fff; padding: 14px 20px; position: sticky; top: 0; z-index: 100; display: flex; justify-content: space-between; align-items: center; }
+    header h1 { font-size: 1.05rem; font-weight: 700; }
+    .wa-btn { background: #25d366; color: #fff; text-decoration: none; padding: 8px 14px; border-radius: 6px; font-size: 0.85rem; font-weight: 600; }
+    .hero { max-width: 1060px; margin: 22px auto; padding: 34px 20px; background: linear-gradient(135deg, #ecfccb, #fefce8); border-radius: 14px; border: 1px solid var(--border); text-align: center; }
+    .hero h2 { font-size: 1.75rem; color: var(--dark); margin-bottom: 10px; }
+    .hero p { color: var(--muted); max-width: 640px; margin: 0 auto 18px; font-size: 0.96rem; }
+    .cta-row { display: flex; gap: 10px; justify-content: center; flex-wrap: wrap; }
+    .btn { padding: 10px 18px; border-radius: 8px; text-decoration: none; font-weight: 600; font-size: 0.92rem; }
+    .btn-primary { background: var(--primary); color: #fff; }
+    .btn-outline { background: #fff; color: var(--primary); border: 1px solid var(--primary); }
+    .container { max-width: 1060px; margin: 0 auto; padding: 8px 20px 48px; }
+    .section-title { font-size: 1.3rem; color: var(--dark); margin: 24px 0 14px; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 16px; }
+    .card { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 16px; display: flex; flex-direction: column; justify-content: space-between; }
+    .badge { display: inline-block; font-size: 0.72rem; font-weight: 600; color: var(--primary); background: #ecfccb; padding: 3px 8px; border-radius: 99px; margin-bottom: 8px; }
+    .card h3 { font-size: 1rem; margin-bottom: 4px; }
+    .price { font-size: 1.08rem; font-weight: 700; color: var(--dark); margin: 6px 0 12px; }
+    .order-btn { width: 100%; padding: 9px; background: #25d366; color: #fff; border: none; border-radius: 7px; font-weight: 600; cursor: pointer; }
+    .info-box { background: #fff; border: 1px solid var(--border); border-radius: 12px; padding: 20px; margin-top: 28px; }
+    .info-box p { font-size: 0.92rem; color: var(--muted); margin-top: 6px; }
+    footer { text-align: center; padding: 18px; font-size: 0.82rem; color: var(--muted); border-top: 1px solid var(--border); }
+  </style>
+</head>
+<body>
+  <div class="demo-bar">Sample Website Preview prepared by HackKro Private Limited</div>
+  <header>
+    <h1>Bhumitra Jalalpur FPO</h1>
+    <a class="wa-btn" href="https://wa.me/919720333839?text=Namaste%20Bhumitra%20FPO%2C%20mujhe%20millet%20snacks%20ke%20baare%20mein%20jaanna%20hai." target="_blank">Order on WhatsApp</a>
+  </header>
+
+  <section class="hero">
+    <h2>Healthy Millet Snacks by Farmers of Shamli</h2>
+    <p>Official digital catalog for Pious Land &amp; Jowar Millet Bhujia — ready for direct customers, B2B distributors, and exhibition visitors.</p>
+    <div class="cta-row">
+      <a href="#products" class="btn btn-primary">View Catalog</a>
+      <a href="https://wa.me/919720333839?text=Namaste%2C%20mujhe%20Bhumitra%20FPO%20ke%20bulk%20%2F%20distributor%20inquiry%20karni%20hai." target="_blank" class="btn btn-outline">B2B / Wholesale Inquiry</a>
+    </div>
+  </section>
+
+  <main class="container">
+    <h2 class="section-title" id="products">Featured Products</h2>
+    <div class="grid" id="grid"></div>
+    <div class="info-box">
+      <h3>FPO &amp; Contact Details</h3>
+      <p><strong>Organization:</strong> Bhumitra Jalalpur Farmer Producer Company Limited</p>
+      <p><strong>Contact Person:</strong> Sandeep Joshia (Chairman)</p>
+      <p><strong>Address:</strong> Vill. Jalalpur, Post- Banat, Shamli, UP - 247776</p>
+      <p><strong>Phone:</strong> +91 9720333839 / 8077968980 | <strong>Email:</strong> bhumitrajalalpur@gmail.com</p>
+    </div>
+  </main>
+
+  <footer>© 2026 Bhumitra Jalalpur FPO | Demo by HackKro Private Limited (+91 9694793883)</footer>
+
+  <script>
+    const PHONE = "919720333839";
+    const PRODUCTS = [
+      { category: "Millet Snacks", name: "Jowar Millet Bhujia (250g)", price: "₹70 / Pack" },
+      { category: "Pious Land", name: "Organic Chatpata Healthy Namkeen — Bajra Millets", price: "Ask on WhatsApp" },
+      { category: "B2B / Bulk", name: "Wholesale, Retail & Exhibition Supply", price: "Custom Quote" }
+    ];
+    const grid = document.getElementById("grid");
+    PRODUCTS.forEach(p => {
+      const url = `https://wa.me/${PHONE}?text=${encodeURIComponent(`Namaste Bhumitra FPO, mujhe *${p.name}* (${p.price}) ke baare mein order/inquiry karni hai.`)}`;
+      grid.innerHTML += `<div class="card"><div><span class="badge">${p.category}</span><h3>${p.name}</h3><div class="price">${p.price}</div></div><button class="order-btn" onclick="window.open('${url}','_blank')">Inquire on WhatsApp</button></div>`;
+    });
+  </script>
+</body>
+</html>
